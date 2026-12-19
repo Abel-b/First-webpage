@@ -1,0 +1,19 @@
+{
+  "type": "module",
+  "engines": {
+    "node": "22.24.0"
+  },
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "name": "semay-phase75-vite",
+  "devDependencies": {
+    "vite": "8.3.7"
+  },
+  "private": true,
+  "version": "1.0.0"
+}
