@@ -1,0 +1,1 @@
+{"name":"semay-next-acceptance","version":"1.0.0","private":true,"scripts":{"build":"next build","start":"next start"},"dependencies":{"next":"16.5.3","react":"19.3.1","react-dom":"19.3.1"}}

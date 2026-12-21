@@ -1,0 +1,1 @@
+const express=require("express"); const app=express(); app.get("/",(_,res)=>res.send("SemayCloud standalone Express")); app.get("/health",(_,res)=>res.send("express healthy")); app.listen(Number(process.env.PORT || 8080),"0.0.0.0");

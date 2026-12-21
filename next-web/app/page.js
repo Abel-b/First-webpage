@@ -1,0 +1,1 @@
+export const dynamic="force-dynamic"; export default function Page() { return <main><h1>SemayCloud Next.js server rendering</h1></main>; }
